@@ -1,0 +1,21 @@
+Format salah!
+
+MODE UPLOAD FILE (ke ikykuun/fiturbot):
+- .upgh nama_file (reply gambar/video/audio/sticker/dokumen/font apa aja)
+- .upgh nama_file (reply teks)
+- .upgh nama_file (reply file .json / dokumen json)
+- .upgh folder/nama_file (biar masuk subfolder)
+- .upgh (auto-generate nama berdasarkan media type)
+
+SUPPORT:
+📷 Image: jpg, png, gif, webp, bmp
+🎥 Video: mp4, avi, mkv, mov, flv
+🎵 Audio: mp3, wav, flac, opus, aac
+📄 Document: pdf, doc, docx, xls, xlsx, ppt
+📦 Archive: zip, rar, 7z, tar, gz
+🔤 Font: ttf, otf, woff, woff2
+🧩 Code: json, js, ts, py, java, cpp, html, css
+
+MODE PUSH JADI REPO (reply ZIP):
+- .upgh nama-repo|true/false
+  → isi ZIP bakal di-extract & di-push jadi repo GitHub baru/existing
